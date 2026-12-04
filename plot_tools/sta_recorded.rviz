@@ -1,0 +1,94 @@
+Panels:
+- Class: rviz_common/Displays
+  Name: Displays
+- Class: rviz_common/Views
+  Name: Views
+Visualization Manager:
+  Class: ''
+  Name: root
+  Enabled: true
+  Value: true
+  Global Options:
+    Fixed Frame: odom
+    Background Color: 35; 35; 40
+    Frame Rate: 30
+  Displays:
+  - Class: rviz_default_plugins/Grid
+    Name: Grid
+    Enabled: true
+    Value: true
+    Cell Size: 0.2
+    Plane Cell Count: 20
+    Color: 110; 110; 115
+    Alpha: 0.4
+    Reference Frame: <Fixed Frame>
+    Plane: XY
+    Normal Cell Count: 0
+    Line Style:
+      Value: Lines
+      Line Width: 0.01
+  - Class: rviz_default_plugins/Path
+    Name: Reference trajectory
+    Enabled: true
+    Value: true
+    Alpha: 1.0
+    Color: 255; 90; 90
+    Buffer Length: 1
+    Line Style: Billboards
+    Line Width: 0.018
+    Pose Style: None
+    Offset:
+      X: 0.0
+      Y: 0.0
+      Z: 0.02
+    Topic:
+      Value: /sta_recorded/desired_path
+      Depth: 1
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Durability Policy: Transient Local
+      Filter size: 10
+  - Class: rviz_default_plugins/Path
+    Name: Robot odometry path
+    Enabled: true
+    Value: true
+    Alpha: 1.0
+    Color: 60; 255; 100
+    Buffer Length: 1
+    Line Style: Billboards
+    Line Width: 0.012
+    Pose Style: None
+    Offset:
+      X: 0.0
+      Y: 0.0
+      Z: 0.04
+    Topic:
+      Value: /sta_recorded/actual_path
+      Depth: 1
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Durability Policy: Transient Local
+      Filter size: 10
+  Tools:
+  - Class: rviz_default_plugins/MoveCamera
+  - Class: rviz_default_plugins/Select
+  - Class: rviz_default_plugins/FocusCamera
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Top view
+      Target Frame: <Fixed Frame>
+      Scale: 180.0
+      Angle: 0.0
+      X: 0.0
+      Y: 0.0
+      Near Clip Distance: 0.01
+    Saved: []
+Window Geometry:
+  Width: 1200
+  Height: 800
+  Hide Left Dock: false
+  Hide Right Dock: false
