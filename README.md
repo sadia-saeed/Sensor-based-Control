@@ -8,6 +8,15 @@ the forward part of the figure-eight without a timed blower pause. Current
 settings include a minimum final-alignment turn command, faster approach and
 tracking, and a separate final stopping tolerance.
 
+## Detailed project report
+
+[Read or download the project methodology and evaluation report (PDF)](docs/Project_Methodology_and_Evaluation.pdf).
+
+The 41-page report explains the methodology with flowcharts, diagrams and
+recorded plots; maps the implementation to Rochel et al. (2022); and covers
+supporting visualizations, evidence limitations and a prioritized improvement
+roadmap. Simulation truth and physical odometry results are identified separately.
+
 ## Contents
 
 - `src/STA_controller`: controller, hardware/Gazebo launches, configurations and tests.
@@ -15,7 +24,8 @@ tracking, and a separate final stopping tolerance.
 - `env.bash`: selects this workspace and clears unrelated ROS overlays.
 
 Generated results, recordings, plots, videos, backups, build/install directories,
-research PDFs and research handoff documents are excluded.
+research PDFs and research handoff documents are excluded. The requested project
+report above is the explicit PDF documentation exception.
 
 ## Build on the PC
 
